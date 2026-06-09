@@ -1,0 +1,65 @@
+# Secrets
+.env
+.env.*
+token.txt
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Model weights and generated model artifacts
+my_custom_controlnet/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Generated data, training data, and outputs
+data/
+final_training_data/
+clean_dataset/
+raw_models/
+rendered_dataset/
+training_dataset/
+trash_dataset/
+load/
+backup/
+
+# Upstream/source snapshots and temp folders
+temp_source/
+temp_code/
+
+# Local one-off helper scripts
+fix_run.py
+test.py
+
+# Blender local runtime
+blender_bin/
+blender-*.tar.xz
+
+# Archives, media, and local documents
+*.zip
+*.mp4
+*.pdf
+*.docx
+3d*.png
+command.txt
+
+# 3D generated files
+*.glb
+*.gltf
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

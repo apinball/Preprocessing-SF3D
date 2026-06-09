@@ -1,0 +1,55 @@
+# Blender related - Not used by Dockerfile
+blender-3.6.7-linux-x64.tar.xz
+blender_bin/
+
+# Large datasets and intermediate files - Not used by Dockerfile
+clean_dataset/
+raw_models/
+rendered_dataset/
+final_training_data/
+training_dataset/
+trash_dataset/
+temp_code/
+temp_source/
+
+# Local data directories that shouldn't be in the image
+data/
+my_custom_controlnet/
+
+# Miscellaneous large/unnecessary files
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.glb
+*.gltf
+*.mp4
+*.pdf
+*.docx
+*.zip
+*.tar.xz
+token.txt
+command.txt
+3d1.png
+3d2.png
+3d3.png
+3d4.png
+
+
+# Python scripts not explicitly copied into the image
+# run.py is KEPT because it's copied by the Dockerfile
+blender_script.py
+compare.py
+download_data.py
+filter.py
+fix_run.py
+preprocess_data.py
+test.py
+train.py
+
+# Git related
+.git/
+.gitignore
+
+# Backups
+backup/
